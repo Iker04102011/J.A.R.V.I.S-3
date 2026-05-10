@@ -1,0 +1,69 @@
+# ═══════════════════════════════════════════════
+# J.A.R.V.I.S ULTIMATE — Requirements
+# ═══════════════════════════════════════════════
+
+# Core
+sounddevice
+numpy
+requests
+pillow
+
+# STT - Speech to Text
+faster-whisper
+
+# TTS - Text to Speech
+piper-tts
+
+# Web & Search
+beautifulsoup4
+duckduckgo-search
+playwright
+
+# Computer control
+pyautogui
+pyperclip
+pygetwindow; sys_platform == "win32"
+pywinauto; sys_platform == "win32"
+
+# Screen capture & vision
+opencv-python
+mss
+
+# System monitoring
+psutil
+
+# File management
+send2trash
+
+# Windows-only
+comtypes; sys_platform == "win32"
+pycaw; sys_platform == "win32"
+win10toast; sys_platform == "win32"
+
+# Media & files
+youtube-transcript-api
+python-pptx
+
+# UI
+pyqt6
+
+# NEW: Configuration & validation
+pydantic>=2.0
+
+# NEW: Structured logging
+structlog
+
+# NEW: Gemini API (for agent planning & vision)
+google-genai
+
+# NEW: Schedule for cron-like tasks
+schedule
+
+# NEW: MQTT for smart home integration
+paho-mqtt
+
+# NEW: Rich for terminal output
+rich
+
+# NEW: Watchdog for file system events
+watchdog
