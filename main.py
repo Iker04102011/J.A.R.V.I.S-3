@@ -139,7 +139,7 @@ class OllamaClient:
         available = self._get_available_models()
 
         if not available:
-            return False, "No models found in Ollama. Run 'ollama pull qwen2.5:14b' to download a model."
+            return False, "No models found in Ollama. Run 'ollama pull qwen2.5:3b' to download a model."
 
         # Check exact match
         if self.model in available:
